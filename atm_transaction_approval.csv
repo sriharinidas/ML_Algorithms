@@ -1,0 +1,7 @@
+Balance,Amount,Daily Limit,International,Status
+12000,2000,10000,No,Aproved
+5000,7000,10000,No,Rejected
+25000,5000,15000,No,Aproved
+8000,3000,5000,No,Aproved
+15000,12000,10000,No,Rejected
+30000,8000,15000,Yes,Rejected
