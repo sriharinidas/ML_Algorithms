@@ -1,0 +1,16 @@
+Weather,Previous Delay (min),Route Condition,Train Delayed
+Sunny,0,Good,0
+Rainy,20,Poor,1
+Cloudy,5,Good,0
+Rainy,15,Moderate,1
+Sunny,10,Good,0
+Stormy,30,Poor,1
+Cloudy,25,Moderate,1
+Sunny,5,Moderate,0
+Rainy,10,Poor,1
+Cloudy,0,Good,0
+Stormy,20,Poor,1
+Sunny,15,Moderate,0
+Rainy,25,Moderate,1
+Cloudy,10,Good,0
+Stormy,5,Poor,1
