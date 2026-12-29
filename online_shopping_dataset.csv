@@ -1,0 +1,7 @@
+Customer_ID,Age,Time_On_Website,Products_Viewed,Previous_Purchases,Items_In_Cart,Purchase_Status
+101,22,5,2,0,0,0
+102,25,30,8,3,4,1
+103,35,20,3,1,1,0
+104,28,45,12,5,6,1
+105,40,8,2,2,0,0
+,24,35,10,4,5,1
